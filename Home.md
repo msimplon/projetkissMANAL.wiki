@@ -38,7 +38,14 @@ Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et
 Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet, etapes, les choses ne sont pas dans n'importe quel ordre, définir...
 
 ## wireframes
+Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet, etapes, les choses ne sont pas dans n'importe quel ordre, définir...
 
 ## site map
+Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet, etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+Représentation graphique de l'ensemble des écrans de l'application avec une indication du parcours de l'utilisateur d'un écran à l'autre.
+Autre représentation du site map! fichier XML, plan du site. 
 
 ## Charte graphique 
+-Typographie : choix des polices ave leurs variantes (italiques, gras, +/- gras)
+-Code couleurs : Ne pas choisir trop de couleur, et en rapport avec le public
+-Iconopgraphie : icônes, images (Creative Commons, libre de droits)
