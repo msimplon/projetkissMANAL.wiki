@@ -46,6 +46,6 @@ Représentation graphique de l'ensemble des écrans de l'application avec une in
 Autre représentation du site map! fichier XML, plan du site. 
 
 ## Charte graphique 
--Typographie : choix des polices ave leurs variantes (italiques, gras, +/- gras)
--Code couleurs : Ne pas choisir trop de couleur, et en rapport avec le public
--Iconopgraphie : icônes, images (Creative Commons, libre de droits)
+* -Typographie : choix des polices ave leurs variantes (italiques, gras, +/- gras)
+* -Code couleurs : Ne pas choisir trop de couleur, et en rapport avec le public
+* -Iconopgraphie : icônes, images (Creative Commons, libre de droits)
